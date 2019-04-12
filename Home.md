@@ -6,6 +6,7 @@
 * [01/03/2019](https://github.com/Arquisoft/dechat_es4b/wiki/01-03-2018)
 * [22/03/2019](https://github.com/Arquisoft/dechat_es4b/wiki/2019-03-22)
 * [29/03/2019](https://github.com/Arquisoft/dechat_es4b/wiki/2019-03-29)
+* [12/04/2019](https://github.com/Arquisoft/dechat_es4b/wiki/2019-04-12)
 
 ## References
 Explanation...
